@@ -1,0 +1,10 @@
+.container-lista{
+  display: flex;
+  flex-direction: column;
+}
+
+.lista{
+  list-style-type: none;
+  padding-left: 1rem;
+  margin-top: 1rem;
+}
