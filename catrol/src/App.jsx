@@ -53,12 +53,16 @@ function App() {
     localStorage.setItem("gatos", JSON.stringify(gatos))
   }, [gatos])
 
-  function criarGato(nome, cor, peso) {
+  function criarGato(nome, sexo, cor, peso, castrado, juncao, data) {
     const novoGato = {
       id: gatos.length + 1,
-      nome: nome,
-      cor: cor,
-      peso: peso
+      nome,
+      sexo,
+      cor,
+      peso,
+      castrado,
+      juncao,
+      data,
     }
 
     setGatos([...gatos, novoGato])
